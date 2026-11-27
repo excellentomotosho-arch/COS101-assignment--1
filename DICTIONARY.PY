@@ -1,1 +1,59 @@
 
+# MAIN PROGRAM
+
+while True:
+
+    print("\n===== MULTILINGUAL DICTIONARY =====")
+
+    print("1. Hausa")
+    print("2. Yoruba")
+    print("3. Igbo")
+    print("4. French")
+    print("5. Spanish")
+
+    print("6. Exit")
+
+    choice = input("\nChoose a language: ").strip().lower()
+
+    # LANGUAGE SELECTION
+
+    languages = {
+        "1": "hausa",
+        "2": "yoruba",
+        "3": "igbo",
+        "4": "french",
+        "5": "spanish"
+    }
+
+    if choice == "6" or choice == "exit":
+        print("Thank you for using the dictionary!")
+        break
+
+    if choice not in languages and choice not in dictionary:
+        print("Sorry, that language is not available.")
+        print("Please try another language.")
+        continue
+
+    if choice in languages:
+        selected_language = languages[choice]
+    else:
+        selected_language = choice
+
+    print("\nYou selected:", selected_language.upper())
+
+    # WORD SEARCH
+
+    while True:
+
+        word = input("\nEnter a word (or 'back' to change language): ").strip().lower()
+
+        if word == "back":
+            break
+
+        if word in dictionary[selected_language]:
+
+            print("Meaning:", dictionary[selected_language][word])
+
+        else:
+
+            print("Word not found. Try another word.")
