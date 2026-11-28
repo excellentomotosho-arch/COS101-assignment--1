@@ -1,4 +1,48 @@
 dictionary = {
+"bura": {
+        "Lekwa": "enter",
+        "Mbiryà": "pinch",
+        "delemtà": "sell",
+        "Yari": "millet",
+        "Ptsà": "roast",
+        "Wùtà": "see",
+        "Wùlfù": "seed",
+        "Tsawa": "lock",
+        "Mbersa": "believe",
+        "Shara": "unroll",
+        "Pwàra": "accompany",
+        "Peremtà": "bathe",
+        "Ntemta": "pay",
+        "Ndàtà": "cook",
+        "Mbàl": "beer",
+        "Kwahà": "scratch",
+        "Kumshi": "laugh",
+        "Kwasuku": "market",
+        "Dùwàri": "hide",
+        "Kuhyi": "king"
+    }
+"hausa": {
+    "Yaro": "boy",
+    "Yarinya": "girl",
+    "Namiji": "man",
+    "Mace": "woman",
+    "Rana": "day",
+    "Dare": "night",
+    "Wata": "month",
+    "Shekara": "year",
+    "Sama": "sky",
+    "Kasa": "ground",
+    "Dutse": "stone",
+    "Dutse": "rock",
+    "Dare": "darkness",
+    "Hanya": "road",
+    "Kofa": "door",
+    "Taga": "window",
+    "Wuka": "knife",
+    "Cokali": "spoon",
+    "Kwano": "bowl",
+    "Gishiri": "salt"
+}
     "yoruba": {
         "Bawo": "hello",
         "E kaaro": "good morning",
@@ -50,10 +94,10 @@ while True:
 
     print("\n===== MULTILINGUAL DICTIONARY =====")
 
-    print("1. Hausa")
-    print("2. Yoruba")
-    print("3. Igbo")
-    print("4. French")
+    print("1. bura")
+    print("2. hausa")
+    print("3. yoruba")
+    print("4. Igbo")
     print("5. Spanish")
 
     print("6. Exit")
