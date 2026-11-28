@@ -1,4 +1,27 @@
-
+dictionary = {
+    "yoruba": {
+        "Bawo": "hello",
+        "E kaaro": "good morning",
+        "E se": "thank you",
+        "Jowo": "please",
+        "Omi": "water",
+        "Ounje": "food",
+        "Ile": "house",
+        "Ile-iwe": "school",
+        "Iwe": "book",
+        "Ore": "friend",
+        "Ife": "love",
+        "Iya": "mother",
+        "Baba": "father",
+        "Omo": "child",
+        "Oorun": "sun",
+        "Osupa": "moon",
+        "Ina": "fire",
+        "Igi": "tree",
+        "Wa": "come",
+        "Lo": "go"
+    }
+}
 # MAIN PROGRAM
 
 while True:
